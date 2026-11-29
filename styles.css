@@ -98,3 +98,6 @@ nav a.l{padding:12px 4px}.dd{display:block;position:static;box-shadow:none;borde
 .card{flex:0 1 260px}
 .tiles {    display:flex;   flex-wrap:wrap; justify-content:center; gap:16px;}
 .tile {display:flex;    flex-wrap:wrap; justify-content:center; gap:16px;   }
+blockquote{
+  color:var(--ink);
+}
