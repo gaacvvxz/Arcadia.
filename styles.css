@@ -30,7 +30,7 @@ nav li:hover .dd{display:block}
 .hero p{font-size:1.1rem;max-width:520px;opacity:.95}
 .btn{display:inline-block;background:var(--accent);color:#1b1206;font-weight:700;padding:13px 26px;border-radius:999px;margin:8px 10px 0 0}
 .btn.o{background:transparent;color:#fff;border:2px solid #fff}
-.arca-img{text-align:center; height: 300px; border-radius: 30px; filter:drop-shadow(0 10px 20px #0004) }
+.arca-img{text-align:center; height: 30px; border-radius: 30px; filter:drop-shadow(0 10px 20px #0004) }
 .tiles{margin-top:-52px;position:relative;z-index:2}
 .tiles .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .tile{border-radius:14px;color:#fff;padding:26px 20px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:800;letter-spacing:.04em;box-shadow:0 10px 24px #0003;transition:transform .2s}
