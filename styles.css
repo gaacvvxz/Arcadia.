@@ -1,5 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
 
+
+@media(max-width: 500px){
+    #telefono{
+        display: block;
+    }
+}
+
+/*Tableta*/
+/*Pequeño Fix: se deben colocar espacios antes y despues de and*/
+@media(min-width: 501px) and (max-width: 768px){
+  
+    #tableta{
+        display: block;
+    }
+}
+
 /* ========== VARIABLES (modo claro / oscuro) ========== */
 :root{
   --bg:#fff;--ink:#1f2a37;--muted:#5b6776;--brand:#0b6e8a;--brand-d:#084f64;
